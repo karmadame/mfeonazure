@@ -22,8 +22,8 @@
         "production": {
           "fileReplacements": [
             {
-              "replace": "shell/environment.ts",
-              "with": "shell/environment.prod.ts"
+              "replace": "shell/src/environment.ts",
+              "with": "shell/src/environment.prod.ts"
             }
           ]
         }
