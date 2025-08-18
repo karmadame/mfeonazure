@@ -1,5 +1,5 @@
 import { ModuleFederationConfig } from '@nx/module-federation';
-import {environment} from "./src/environtment";
+import {environment} from "./src/environment";
 
 const config: ModuleFederationConfig = {
   name: 'shell',
