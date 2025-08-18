@@ -1,4 +1,5 @@
 import { ModuleFederationConfig } from '@nx/module-federation';
+import {environment} from "./src/environtment";
 
 const config: ModuleFederationConfig = {
   name: 'shell',
@@ -15,8 +16,7 @@ const config: ModuleFederationConfig = {
    *
    */
   remotes: [
-      ['remote1', 'http://localhost:4201/'],
-      ['remote2', 'http://localhost:4202/'],
+      ['remote1', environment.remote1Url],
   ]
 };
 

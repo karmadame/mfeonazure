@@ -17,6 +17,16 @@
         "assets": [
           "shell/src/staticwebapp.config.json"
         ]
+      },
+      "configurations": {
+        "production": {
+          "fileReplacements": [
+            {
+              "replace": "shell/environment.ts",
+              "with": "shell/environment.prod.ts"
+            }
+          ]
+        }
       }
     }
   }
