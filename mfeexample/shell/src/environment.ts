@@ -1,3 +1,3 @@
 export const environment = {
-    remote1Url: 'http://localhost:4201/'
+    remote1Url: 'https://delightful-wave-090eb1d0f.1.azurestaticapps.net/'
 };
